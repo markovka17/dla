@@ -40,6 +40,42 @@ For previous years versions, see [Past Versions](#past-versions) section.
   - Lecture: A review of general Source Separation and Denoising, Encoder-Decoder-Separator architectures, Demucs family, DCCRN, FullSubNet+, BandSplitRNN
   - Seminar: Metrics
 
+- [**week07**](./week07) Source Separation II
+
+  - Lecture: Speech separation, Blind and Target Separation, Recurrent(TasNet, DPRNN, VoiceFilter) and CNN(ConvTasNet, SpEx+)
+  - Seminar: Wiener Filter, DEMUCS; streaming processing and performance metrics
+
+- [**week08**](./week08) Audio-Visual Deep Learning
+
+  - Lecture: Audio-Visual Fusion, Source Separation, Speech Recognition, and Self-Supervised Models. Wav2Lip and joint audio-visual generation (Diffusion and LLM-based).
+
+- [**week09**](./week09) Text to Speech (TTS) I -- Acoustic Models
+
+  - Lecture: Tacotron, DeepVoice, GST, FastSpeech, GlowTTS, GradTTS, Datasets
+  - Seminar: Text-to-speech alignment and prosody: framewise argmax, monotonic alignment search, and duration prediction
+
+- [**week10**](./week10) Text to Speech (TTS) -- Vocoders and End-to-End
+
+  - Lecture: WORLD, WaveNet, WaveRNN, LPCNet, WaveGlow, MelGAN and HiFiGAN, Vocos; Diffuision (WaveGrad, DiffWave); VITS; Neural Codecs
+  - Seminar: Experiments with HiFi-GAN: mel preprocessing, upsampling artifacts, periodicity, and comparison with Griffin-Lim
+
+- [**week11**](./week11) Voice Biometry I
+
+  - Lecture: Introduction. Reverberation. CMs for recorded and synthesized speech detection (LCNN, RawNet2, AASIST). GNNs
+  - Seminar: ASVspoof, Sinc-layer, GNN
+
+- [**week12**](./week12) Voice Biometry II
+
+  - Lecture : ASV systems. SASV systems. Streaming
+  - Seminar: Review of ASVSpoof Challenge 2025 program committee report
+
+- [**week13**](./week13) Music Analysis and Generation
+
+  - Lecture : Forms of music pieces (sheet music, piano roll, MIDI), music theory (measures, time signature, notes, sheet music notation), STFT Vs MIDI, Chroma features, chords and Automatic Chord Recognition, review of music generation and challenges
+  
+
+
+
 TBA
 <!--
 
